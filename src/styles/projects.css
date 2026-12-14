@@ -1,0 +1,984 @@
+
+/* 项目经验 */
+
+.projects-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.projects-heading h2 {
+  margin: 0;
+}
+
+.projects-heading span {
+  color: var(--color-muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+/* 分类导航 */
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.project-filters button {
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text);
+  padding: 9px 16px;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.project-filters button:hover {
+  background: var(--color-hover-bg);
+  border-color: var(--color-hover-border);
+}
+
+.project-filters button.active {
+  background: var(--color-hover-bg);
+  border-color: var(--color-hover-border);
+  color: var(--color-heading);
+}
+
+/* 项目列表 */
+
+.project-item {
+  border-top: 1px solid var(--color-divider);
+}
+
+.project-item:last-child {
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.project-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 32px 0;
+}
+
+.project-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.project-info h3 {
+  margin: 0 0 10px;
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.project-info p {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.project-toggle {
+  flex-shrink: 0;
+  align-self: center;
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 10px 15px;
+  color: var(--color-text);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.project-toggle:hover {
+  background: var(--color-hover-bg);
+  border-color: var(--color-hover-border);
+}
+
+.project-toggle:focus-visible,
+.project-filters button:focus-visible {
+  outline: 2px solid var(--color-muted);
+  outline-offset: 3px;
+}
+
+/* 展开的项目详情 */
+
+.project-details {
+  display: grid;
+  gap: 26px;
+  padding: 30px;
+  margin-bottom: 30px;
+  background: var(--color-expanded);
+  border-radius: 8px;
+}
+
+.project-details h4 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--color-heading);
+}
+
+.project-details p {
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.75;
+  white-space: pre-line;
+  margin: 0;
+}
+
+.project-github-link {
+  display: inline-flex;
+  width: fit-content;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-divider);
+  color: var(--color-text);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.project-github-link:hover {
+  color: var(--color-heading);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.project-github-link:focus-visible {
+  outline: 2px solid var(--color-muted);
+  outline-offset: 3px;
+}
+
+.project-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 30px;
+  margin: 0;
+  padding: 24px 26px;
+  background: var(--color-hover-bg);
+  border: 1px solid var(--color-hover-border);
+  border-radius: 8px;
+}
+
+.project-overview > div {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.project-overview dt {
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+.project-overview dd {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* 项目成果 */
+
+.project-outcome-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.project-outcome-heading h4 {
+  margin-bottom: 0;
+}
+
+.project-outcome-heading span {
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.project-outcome {
+  margin-top: 12px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.project-details-outcome > p {
+  padding: 24px 0;
+}
+
+.outcome-sections {
+  display: grid;
+}
+
+.outcome-section {
+  display: grid;
+  gap: 22px;
+  padding: 28px 0;
+}
+
+.outcome-section.has-figure {
+  grid-template-columns: minmax(300px, 0.9fr) minmax(0, 1.1fr);
+  gap: 34px;
+  align-items: center;
+}
+
+.outcome-section.has-figure .outcome-section-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.outcome-section.has-figure .outcome-figure {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.outcome-section + .outcome-section {
+  border-top: 1px solid var(--color-divider);
+}
+
+.outcome-section-copy {
+  display: grid;
+  gap: 12px;
+}
+
+.outcome-section h5 {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.outcome-section ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 20px;
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.outcome-figure {
+  width: 100%;
+  margin: 0;
+}
+
+.outcome-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.outcome-figure figcaption {
+  margin-top: 9px;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.project-research-details {
+  padding: 28px 0;
+  border-top: 1px solid var(--color-divider);
+}
+
+.project-research-details > h5 {
+  margin: 0 0 20px;
+  color: var(--color-heading);
+  font-size: 15px;
+}
+
+.project-detail-sections {
+  display: grid;
+  gap: 26px;
+}
+
+.project-detail-section {
+  display: grid;
+  gap: 12px;
+}
+
+.project-detail-section h6 {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-detail-section > p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.project-detail-list {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding-left: 20px;
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.project-detail-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.project-detail-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.project-detail-table th,
+.project-detail-table td {
+  padding: 11px 13px;
+  border: 1px solid var(--color-divider);
+  text-align: left;
+  vertical-align: top;
+}
+
+.project-detail-table th {
+  background: var(--color-hover-bg);
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+.project-detail-table tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--color-hover-bg) 45%, transparent);
+}
+
+.featured-case,
+.portfolio-catalog {
+  padding: 28px 0;
+}
+
+.portfolio-catalog {
+  border-top: 1px solid var(--color-divider);
+}
+
+.project-details .outcome-eyebrow {
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.featured-case-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+  max-width: 100%;
+  margin: 12px 0 22px;
+}
+
+.featured-case-title {
+  color: var(--color-heading);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.55;
+  text-decoration: none;
+}
+
+.featured-case-title:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.featured-case-details {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+}
+
+.project-details .featured-case-details p {
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.project-details .featured-case-details .case-performance {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.case-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.case-tags span {
+  padding: 3px 9px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  color: var(--color-text);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.catalog-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.catalog-heading span {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.industry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 36px;
+}
+
+.industry-group {
+  padding: 20px 0;
+  border-top: 1px solid var(--color-divider);
+}
+
+.industry-group h5 {
+  margin: 0 0 12px;
+  color: var(--color-heading);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.industry-group ul {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.industry-group a {
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1.7;
+  text-decoration: none;
+}
+
+.industry-group a:hover {
+  color: var(--color-heading);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.catalog-article {
+  display: grid;
+  gap: 4px;
+}
+
+.catalog-performance {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.industry-grid.is-flat .industry-group {
+  grid-column: 1 / -1;
+}
+
+.industry-grid.is-flat .industry-group ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 36px;
+  row-gap: 14px;
+}
+
+.featured-case-title:focus-visible,
+.industry-group a:focus-visible,
+.insight-article-title:focus-visible,
+.result-link-group a:focus-visible {
+  outline: 2px solid var(--color-muted);
+  outline-offset: 3px;
+}
+
+/* 策略输出与行业洞察 */
+
+.article-outcome {
+  margin-top: 12px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.article-category {
+  padding: 28px 0 8px;
+}
+
+.article-category + .article-category {
+  margin-top: 20px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.article-category > h5 {
+  margin: 0 0 18px;
+  color: var(--color-heading);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.insight-article {
+  padding: 24px 0;
+  border-top: 1px solid var(--color-divider);
+}
+
+.insight-article-title {
+  display: inline-block;
+  color: var(--color-heading);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.insight-article-title:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.insight-tags {
+  margin-top: 12px;
+}
+
+.insight-summary {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0 0;
+}
+
+.insight-summary > div {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.insight-summary dt {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.insight-summary dd {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* 活动与奖项作品目录 */
+
+.link-outcome {
+  margin-top: 12px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.result-link-group {
+  padding: 28px 0 8px;
+}
+
+.result-link-group + .result-link-group {
+  margin-top: 20px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.result-link-group h5 {
+  margin: 0 0 18px;
+  color: var(--color-heading);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.result-link-group ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.result-link-group li {
+  padding: 0;
+}
+
+.result-link-group a {
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.7;
+  text-decoration: none;
+}
+
+.result-link-group a:hover {
+  color: var(--color-heading);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 整体传播成果 */
+
+.social-results {
+  margin-top: 12px;
+  padding-top: 28px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.social-results > h5 {
+  margin: 0 0 20px;
+  color: var(--color-heading);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.result-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.result-metric {
+  display: grid;
+  gap: 5px;
+}
+
+.result-metric strong,
+.peak-result-total strong {
+  color: var(--color-heading);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.result-metric small,
+.peak-result small {
+  margin-left: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.result-metric > span,
+.peak-result-total > span {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.peak-result {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(0, 2fr);
+  gap: 32px;
+  margin-top: 30px;
+  padding: 22px 0;
+  border-top: 1px solid var(--color-divider);
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.peak-result-total {
+  display: grid;
+  gap: 7px;
+}
+
+.peak-result-total strong {
+  font-size: 34px;
+}
+
+.peak-result ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.peak-result li {
+  display: grid;
+  align-content: center;
+  gap: 5px;
+}
+
+.peak-result li span {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.peak-result li strong {
+  color: var(--color-heading);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.project-details .result-date {
+  margin-top: 12px;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.threads-outcome { white-space: normal; }
+.threads-outcome span { display: block; }
+.threads-carousel { position: relative; height: 430px; margin: 32px 0 8px; overflow: hidden; perspective: 1100px; touch-action: pan-y; }
+.threads-slide { position: absolute; left: 50%; top: 50%; width: min(390px, 58vw); height: 330px; padding: 0; border: 0; background: transparent; cursor: pointer; transform: translate(calc(-50% + var(--offset) * 250px), -50%) scale(calc(1 - min(abs(var(--offset)), 3) * .12)); filter: blur(calc(min(abs(var(--offset)), 3) * 2px)); opacity: calc(1 - min(abs(var(--offset)), 3) * .2); transition: transform .55s cubic-bezier(.2,.75,.25,1), filter .55s, opacity .55s; z-index: calc(10 - min(abs(var(--offset)), 5)); }
+.threads-slide img { width: 100%; height: 100%; object-fit: contain; border-radius: 12px; box-shadow: 0 14px 34px #17203922; }
+@media (max-width: 600px) { .threads-carousel { height: 300px; } .threads-slide { width: 68vw; height: 250px; transform: translate(calc(-50% + var(--offset) * 170px), -50%) scale(calc(1 - min(abs(var(--offset)), 3) * .12)); } }
+
+.portfolio-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.portfolio-cta-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.portfolio-cta-copy strong {
+  color: var(--color-heading);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.portfolio-cta-copy span {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.portfolio-cta-button {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 15px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-heading);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.portfolio-cta-button:hover {
+  border-color: var(--color-hover-border);
+  background: var(--color-hover-bg);
+}
+
+.portfolio-cta-button:focus-visible {
+  outline: 2px solid var(--color-muted);
+  outline-offset: 3px;
+}
+
+.projects-empty {
+  color: var(--color-muted);
+  padding: 30px 0;
+}
+
+/* 手机端 */
+
+@media (max-width: 600px) {
+  .project-row {
+    flex-direction: column;
+    gap: 16px;
+    padding: 25px 0;
+  }
+
+  .project-info h3 {
+    font-size: 18px;
+  }
+
+  .project-toggle {
+    align-self: flex-start;
+  }
+
+  .project-details {
+    padding: 20px;
+  }
+
+  .outcome-section.has-figure {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .outcome-section.has-figure .outcome-section-copy,
+  .outcome-section.has-figure .outcome-figure {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .project-overview {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 20px;
+  }
+
+  .project-overview > div {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+
+  .industry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .industry-grid.is-flat .industry-group ul {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .insight-summary > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .result-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .peak-result {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .portfolio-cta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.project-description-bordered {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 18px 20px;
+  line-height: 1.75;
+}
+
+/* 所有项目详情共用一致的标题、正文、表格与卡片层级。 */
+.project-details h5,
+.project-details h6 {
+  color: var(--color-heading);
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+.project-details h5 { margin: 0 0 12px; }
+.project-details h6 { margin: 0 0 8px; }
+.project-details li,
+.project-details td,
+.project-details th {
+  font-size: 14px;
+  line-height: 1.7;
+}
+.project-details th { font-weight: 600; }
+.project-details .project-overview dt { font-size: 12px; }
+.project-details .project-overview dd { font-size: 14px; }
+
+
+.threads-analysis-sections {
+  display: grid;
+  gap: 24px;
+}
+.threads-analysis-sections section {
+  padding-top: 0;
+}
+.threads-analysis-sections h4 { margin-bottom: 10px; }
+.threads-analysis-sections p { margin: 5px 0; line-height: 1.75; }
+.threads-analysis-space { height: 10px; }
+
+
+.threads-analysis-image { display: block; width: 100%; height: auto; max-height: 560px; object-fit: contain; margin: 14px 0 18px; border-radius: 8px; }
+.threads-analysis-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 14px 0 20px; }
+.threads-analysis-card { padding: 18px 20px; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-surface, #fff); }
+.threads-analysis-card h5 { margin: 0 0 12px; }
+.threads-analysis-card ul { margin: 0; padding-left: 1.2em; }
+.threads-analysis-card li { margin: 8px 0; line-height: 1.65; }
+@media (max-width: 700px) { .threads-analysis-cards { grid-template-columns: 1fr; } }
+
+
+.threads-analysis-table-wrap { width: 100%; margin: 12px 0 0; overflow-x: auto; }
+.threads-analysis-table { width: 100%; border-collapse: collapse; text-align: left; }
+.threads-analysis-table th, .threads-analysis-table td { padding: 12px 14px; border: 1px solid var(--color-divider); vertical-align: top; line-height: 1.65; }
+.threads-analysis-table th { font-size: 13px; font-weight: 600; background: color-mix(in srgb, var(--color-border) 18%, white); }
+.threads-analysis-table td:first-child { min-width: 150px; font-weight: 500; }
+.project-details:has(.threads-analysis-sections) { gap: 24px; padding-bottom: 24px; margin-bottom: 16px; }
+.threads-analysis-sections > section:last-child,
+.threads-analysis-sections > section:last-child > :last-child { margin-bottom: 0; }
+
+/* Threads 项目统一字体与文字层级 */
+.project-details:has(.threads-analysis-sections) {
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+  font-size: 14px;
+}
+.project-details:has(.threads-analysis-sections) > div > h4,
+.threads-analysis-sections > section > h4 {
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+.project-details:has(.threads-analysis-sections) p,
+.threads-analysis-table td,
+.threads-analysis-table th,
+.threads-analysis-card li {
+  font-size: 14px;
+  line-height: 1.75;
+}
+.threads-analysis-table th,
+.threads-analysis-card h5 {
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+
+
+/* 全站项目与履历内容采用更紧凑、统一的纵向节奏。 */
+.projects-heading { margin-bottom: 26px; }
+.project-row { padding-block: 24px; }
+.project-info h3 { margin-bottom: 7px; font-size: 19px; }
+.project-details { gap: 20px; padding: 24px; margin-bottom: 22px; }
+.project-details:has(.threads-analysis-sections) { gap: 20px; padding-bottom: 20px; }
+.education-heading, .experience-heading, .contact-heading { margin-bottom: 30px; }
+.education-list { gap: 32px; }
+.education-item { padding-bottom: 32px; }
+.education-top { margin-bottom: 18px; }
+.education-details { gap: 16px; padding: 22px; }
+.timeline-item { --timeline-bottom-gap: 38px; gap: 18px; }
+.timeline-content { padding-bottom: 38px; }
+.contact-grid { gap: 30px 44px; }
+.contact-availability { margin-top: 36px; padding-top: 18px; }
+@media (max-width: 600px) { .project-row { padding-block: 20px; } .project-details { gap: 18px; padding: 18px; } .education-list { gap: 26px; } .education-item { padding-bottom: 26px; } .education-details { padding: 18px; } .timeline-content { padding-bottom: 30px; } }
+

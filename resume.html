@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="张馨的个人简历" />
+  <title>张馨｜个人简历</title>
+  <style>
+    :root{color-scheme:light;--ink:#171717;--muted:#686868;--line:#d7d7d7;--paper:#fff;--bg:#ededed}
+    *{box-sizing:border-box}html{background:var(--bg)}body{margin:0;color:var(--ink);font:14px/1.65 "Microsoft YaHei","PingFang SC","Noto Sans SC",Arial,sans-serif}
+    .toolbar{position:sticky;top:0;z-index:3;display:flex;justify-content:center;gap:10px;padding:12px;background:#171717;color:#fff}
+    .toolbar button{border:1px solid #888;border-radius:2px;background:#fff;color:#171717;padding:8px 15px;font:inherit;cursor:pointer}.toolbar span{align-self:center;font-size:12px;color:#ddd}
+    .sheet{width:min(210mm,calc(100% - 32px));margin:28px auto;padding:17mm 18mm 16mm;background:var(--paper);box-shadow:0 5px 28px #00000018}
+    header{display:grid;grid-template-columns:1fr 30mm;gap:12mm;align-items:center;padding-bottom:7mm;border-bottom:2px solid var(--ink)}
+    h1{margin:0 0 2mm;font-size:30px;line-height:1.2;letter-spacing:.12em} .headline{margin:0 0 3mm;font-size:15px;font-weight:600}
+    .intro{max-width:125mm;margin:0;color:#444}.photo-wrap{width:30mm;height:39mm;border:1px solid #bbb;overflow:hidden;background:#f6f6f6}.photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 35%}.contact{display:flex;flex-wrap:wrap;gap:2mm 6mm;margin-top:4mm;color:#444;font-size:12px}.contact span+span:before{content:"/";margin-right:6mm;color:#aaa}
+    section{margin-top:6mm}.section-head{display:flex;align-items:baseline;gap:3mm;margin:0 0 3mm;padding-bottom:1.5mm;border-bottom:1px solid var(--ink)}h2{margin:0;font-size:15px;letter-spacing:.08em}.en{color:#888;font-size:10px;letter-spacing:.12em}
+    .job,.edu{display:grid;grid-template-columns:1fr auto;gap:0 10px;margin:0 0 3.5mm}.job h3,.edu h3,.project h3{margin:0;font-size:13px}.role{margin:0;color:#444;font-weight:600}.date{color:#666;font-size:11px;white-space:nowrap}.detail{grid-column:1/-1;margin:1mm 0 0;color:#454545;font-size:12px;line-height:1.65}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:3mm 7mm}.project{break-inside:avoid}.project h3{font-size:12px}.project p{margin:1mm 0 0;color:#4b4b4b;font-size:11px;line-height:1.55}.project .metric{color:#111;font-weight:600}
+    .skills{display:grid;grid-template-columns:1fr 1fr;gap:2mm 8mm}.skill{font-size:11px;color:#444}.skill b{display:block;color:#171717;font-size:12px}
+    .edu .detail{font-size:11px}.foot{display:flex;justify-content:space-between;margin-top:6mm;padding-top:2mm;border-top:1px solid var(--line);color:#888;font-size:10px}
+    [contenteditable="true"]{outline:none;border-radius:2px} [contenteditable="true"]:focus{box-shadow:0 0 0 2px #aaa}
+    @media(max-width:650px){.sheet{width:100%;margin:0;padding:24px 20px;box-shadow:none}.toolbar{position:relative}header{grid-template-columns:1fr 82px;gap:14px}.photo-wrap{width:82px;height:108px}.projects,.skills{grid-template-columns:1fr}.date{font-size:10px}}
+    @page{size:A4;margin:0}@media print{html,body{background:#fff}.toolbar{display:none}.sheet{width:210mm;min-height:297mm;margin:0;padding:15mm 17mm;box-shadow:none}section{margin-top:5mm}.job,.edu{margin-bottom:2.5mm}.projects{gap:2.2mm 6mm}.foot{margin-top:4mm}}
+  </style>
+</head>
+<body>
+  <div class="toolbar"><button onclick="window.print()">打印 / 另存为 PDF</button><button onclick="document.querySelectorAll('[contenteditable=true]').forEach(e=>e.contentEditable='true');alert('现在可以点击文字直接修改。')">编辑文字</button><span>点击「编辑文字」后可直接修改简历内容；修改后请用浏览器另存此页面。</span></div>
+  <article class="sheet">
+    <header>
+      <div>
+        <h1 contenteditable="true">张馨</h1>
+        <p class="headline" contenteditable="true">品牌传播 · 市场研究 · 数字营销</p>
+        <p class="intro" contenteditable="true">新闻传播与战略信息系统复合背景，拥有品牌公关、商业营销、社交媒体及零售运营实践。擅长把研究洞察转化为清晰的内容策略、传播创意与可执行项目；具备数据分析和 AI 工具应用能力。</p>
+        <div class="contact" contenteditable="true"><span>+86 14747885541</span><span>zhangx1_n@163.com</span><span>中国 / 瑞典</span><span>可随时到岗</span></div>
+      </div>
+      <label class="photo-wrap" title="替换 public/resume-photo.jpg 即可换照片"><img src="/resume-photo.jpg" alt="张馨证件照" /></label>
+    </header>
+
+    <section>
+      <div class="section-head"><h2>工作经历</h2><span class="en">EXPERIENCE</span></div>
+      <article class="job"><div><h3 contenteditable="true">Oolong｜瑞典</h3><p class="role" contenteditable="true">供应链与零售实习生</p></div><time class="date" contenteditable="true">2025.08 — 2026.05</time><p class="detail" contenteditable="true">参与供需资源规划、库存日常管理及零售活动执行，支持供应链协同与门店运营。</p></article>
+      <article class="job"><div><h3 contenteditable="true">罗德公关 Ruder Finn Asia</h3><p class="role" contenteditable="true">公共传播实习生</p></div><time class="date" contenteditable="true">2024.03 — 2024.06</time><p class="detail" contenteditable="true">负责美妆及消费品牌传播文案、直播活动策划执行、电商营销资源协调，并参与行业、竞品与受众研究。支持 Bobbi Brown 中免日上专场直播：搭建 90 分钟直播脚本，统筹 34 项主讲产品、互动玩法与跨平台预热内容。</p></article>
+      <article class="job"><div><h3 contenteditable="true">北京德达互动</h3><p class="role" contenteditable="true">新媒体运营实习生（远程）</p></div><time class="date" contenteditable="true">2023.11 — 2024.02</time><p class="detail" contenteditable="true">参与阿布扎比旅游局社交媒体运营，策划公众号专题与长图文，创作微博内容和抖音短视频；协同客户沟通、内容交付及传播排期。</p></article>
+      <article class="job"><div><h3 contenteditable="true">小米 Xiaomi｜商业营销</h3><p class="role" contenteditable="true">策略与公关实习生（两段经历）</p></div><time class="date" contenteditable="true">2022.08 — 2024.02</time><p class="detail" contenteditable="true">提炼 OTT 商业营销案例并转译品牌价值，支持 B 端内容矩阵、行业趋势解读、竞品分析与传播策略；参与行业活动及营销奖项传播内容。</p></article>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>代表项目</h2><span class="en">SELECTED WORK</span></div>
+      <div class="projects">
+        <article class="project"><h3 contenteditable="true">Threads｜海外社交媒体运营</h3><p contenteditable="true">围绕受众兴趣策划原创内容并持续复盘。90 天浏览量 <span class="metric">294.8 万（+805%）</span>、互动量 <span class="metric">12.2 万（+544%）</span>；99.26% 浏览来自首页推荐。</p></article>
+        <article class="project"><h3 contenteditable="true">中网｜四大满贯竞品研究与活动创意</h3><p contenteditable="true">独立完成 16 页赛事社媒及商业合作研究，提出 7 项中法交流与巴黎奥运主题活动创意，纳入团队整合营销提案。</p></article>
+        <article class="project"><h3 contenteditable="true">杜比｜代际消费与娱乐行为研究</h3><p contenteditable="true">建立千禧一代与 Z 世代对比框架，完成 5 个基础画像维度及 13 个音乐、视频、设备与青年消费专题。</p></article>
+        <article class="project"><h3 contenteditable="true">美妆 KOL 与渠道营销研究</h3><p contenteditable="true">整理 42 位达人候选池并核验历史合作；梳理免税渠道 16 条线上、7 条线下案例，为品牌合作与活动策划提供参考。</p></article>
+        <article class="project"><h3 contenteditable="true">OTT 商业营销竞品与内容策略</h3><p contenteditable="true">搭建结构化竞品研究框架，分析内容、媒体、KOL、活动及传播节奏，将洞察转化为品牌传播和高管内容建议。</p></article>
+        <article class="project"><h3 contenteditable="true">AI 威胁情报多智能体系统</h3><p contenteditable="true">硕士研究项目：构建多来源 IOC 与告警调查流程，加入证据验证、缓存状态识别和可审计报告生成。<a href="https://github.com/eggsy-xinzhang/multi-agent-threat-intelligence-analysis-system">GitHub ↗</a></p></article>
+        <article class="project"><h3 contenteditable="true">银行欺诈流程挖掘与数据仓库建模</h3><p contenteditable="true">完成 BPMN 流程建模、事件日志分析与流程仿真；设计含事实、维度及历史关系的逻辑数据仓库模型。</p></article>
+        <article class="project"><h3 contenteditable="true">营销运营与履约协同</h3><p contenteditable="true">搭建百加得周边库存与履约追踪台账，整理 225 条有效运单及 18 类营销周边，支持账实核对与备货管理。</p></article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>教育背景</h2><span class="en">EDUCATION</span></div>
+      <article class="edu"><div><h3 contenteditable="true">斯德哥尔摩大学｜战略信息系统管理 硕士</h3><p class="detail" contenteditable="true">研究方向：基于智能体 AI 的 SOC 告警调查，关注证据充分性、验证与可追溯性</p></div><time class="date" contenteditable="true">2024 — 2026</time></article>
+      <article class="edu"><div><h3 contenteditable="true">中央财经大学｜新闻学 本科</h3><p class="detail" contenteditable="true">毕业研究：财经媒体 AI 主播的受众态度与使用意愿</p></div><time class="date" contenteditable="true">2020 — 2024</time></article>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>专业能力</h2><span class="en">SKILLS</span></div>
+      <div class="skills">
+        <div class="skill" contenteditable="true"><b>研究与策略</b>市场 / 竞品研究、受众洞察、内容定位、传播策略</div>
+        <div class="skill" contenteditable="true"><b>内容与传播</b>品牌文案、社媒运营、整合营销、直播与活动执行</div>
+        <div class="skill" contenteditable="true"><b>运营与分析</b>项目协同、库存与资源管理、数据复盘、流程优化</div>
+        <div class="skill" contenteditable="true"><b>语言与工具</b>中文（母语）；英语（IELTS 7.5）；AI 工作流、数据分析</div>
+      </div>
+    </section>
+    <div class="foot"><span contenteditable="true">张馨 · 个人简历</span><span>点击文字即可编辑 · A4 打印友好</span></div>
+  </article>
+</body>
+</html>

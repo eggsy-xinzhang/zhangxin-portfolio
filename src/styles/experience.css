@@ -1,0 +1,39 @@
+/* 工作经验：双层反向 C 形时间轴 */
+.experience-section { background: var(--color-page) !important; min-height: auto; border-top: 0; }
+.experience-heading { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 26px; }
+.experience-heading h2 { margin: 0; }
+.experience-heading span { color: var(--color-muted); font-size: 12px; letter-spacing: .08em; }
+.experience-timeline { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: 218px 218px; column-gap: 0; row-gap: 0; width: 100%; max-width: 1040px; margin-inline: auto; }
+.experience-route { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.experience-route-line { fill: none; stroke: var(--color-border); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.timeline-item { position: relative; min-width: 0; }
+/* 第一排两段小米经历拉开距离；第二排三段经历均匀排列。 */
+.timeline-item:nth-of-type(1) { grid-column: 1 / span 3; grid-row: 1; }
+.timeline-item:nth-of-type(2) { grid-column: 4 / span 3; grid-row: 1; }
+.timeline-item:nth-of-type(3) { grid-column: 5 / span 2; grid-row: 2; }
+.timeline-item:nth-of-type(4) { grid-column: 3 / span 2; grid-row: 2; }
+.timeline-item:nth-of-type(5) { grid-column: 1 / span 2; grid-row: 2; }
+.timeline-content { position: relative; height: 100%; padding: 42px 18px 12px; text-align: center; }
+.timeline-dot { position: absolute; top: 16px; left: 50%; z-index: 1; display: grid; place-items: center; width: 34px; height: 34px; transform: translate(-50%, -50%); border: 1px solid var(--color-border); border-radius: 50%; background: var(--color-page); color: var(--color-heading); font-size: 12px; font-weight: 600; }
+.timeline-period { display: block; margin-bottom: 8px; color: var(--color-muted); font-size: 12px; }
+.timeline-content h3 { margin: 0 0 5px; color: var(--color-heading); font-size: 16px; font-weight: 600; }
+.timeline-position { margin: 0 0 6px; color: var(--color-text); font-size: 13px; line-height: 1.5; }
+.timeline-field { max-width: 330px; margin: 0 auto; color: var(--color-muted); font-size: 12px; line-height: 1.55; }
+@media (max-width: 800px) {
+  .experience-timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; gap: 18px 12px; padding-left: 20px; }
+  .experience-route { display: none; }
+  .timeline-item, .timeline-item:nth-of-type(1), .timeline-item:nth-of-type(2), .timeline-item:nth-of-type(3), .timeline-item:nth-of-type(4), .timeline-item:nth-of-type(5) { grid-column: auto; grid-row: auto; }
+  .timeline-content { height: auto; min-height: 150px; padding: 20px 14px 14px; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-surface); text-align: left; }
+  .timeline-dot { top: 18px; left: -21px; width: 28px; height: 28px; transform: translate(-50%, 0); }
+  .timeline-field { margin: 0; }
+}
+@media (max-width: 560px) {
+  .experience-timeline { grid-template-columns: 1fr; gap: 14px; padding-left: 24px; }
+  .timeline-content { min-height: 0; }
+}
+
+.timeline-field { white-space: pre-line; }
+
+
+.experience-section { border-top: 0; }
+
